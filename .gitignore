@@ -1,0 +1,13 @@
+# Binaries
+dkg
+
+# Mac system files
+.DS_Store
+
+# Editor/IDE files
+.idea/
+.vscode/
+
+# Test output
+shares.manual.txt
+shares.txt
